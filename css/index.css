@@ -1,0 +1,34 @@
+header{
+    display: flex;
+   gap: 30%;
+   align-items: center;
+   background-color:darkblue;
+   color:white;
+}
+marquee{
+    background: url(/images/lan2.png) center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 100px;
+
+
+}
+h2{
+    text-align: center;
+    font-size: 50px;
+}
+.content img{
+    margin: 40px;
+    border-radius: 10px;
+    transition: transform 0.3s,box-shadow 0.3s;
+}
+img:hover{
+    transform: scale(1.5);
+}
+footer{
+    text-align: center;
+    font-size: 30px;
+    background-color: black;
+    color: aliceblue;
+}
+
